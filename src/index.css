@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #25f47b;
+  --color-secondary: #7DF9FF;
+  --color-background-light: #102217;
+  --color-background-dark: #102217;
+  --color-text-light: #EAEAEA;
+  --color-border-dark: #28392f;
+  --color-accent-blue: #4A90E2;
+  --color-accent-green: #A7C4BC;
+  --color-border-muted: #4A4A4A;
+
+  --font-display: "Playfair Display", serif;
+  --font-body: "Manrope", sans-serif;
+  --font-serif-display: "Playfair Display", serif;
+
+  --radius: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 300,
+    'GRAD' 0,
+    'opsz' 24;
+}

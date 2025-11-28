@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add New Product</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#25f47b",
+            "background-light": "#f5f8f7",
+            "background-dark": "#102217",
+            "accent-green": "#a7d7c5",
+            "accent-blue": "#5c9ead",
+            "charcoal": "#121212",
+            "off-white": "#eaeaea",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-charcoal font-display text-off-white">
+<div class="flex min-h-screen">
+<!-- SideNavBar -->
+<aside class="w-64 flex-shrink-0 bg-[#1a1a1a] p-4">
+<div class="flex h-full flex-col justify-between">
+<div class="flex flex-col gap-8">
+<div class="flex items-center gap-3 px-2">
+<span class="material-symbols-outlined text-accent-green text-3xl">diamond</span>
+<span class="text-xl font-bold text-white">FineJewelry</span>
+</div>
+<div class="flex flex-col gap-2">
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-white hover:bg-white/10" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg bg-accent-green/20 px-3 py-2 text-accent-green" href="#">
+<span class="material-symbols-outlined">add_box</span>
+<p class="text-sm font-medium">Products</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-white hover:bg-white/10" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<p class="text-sm font-medium">Orders</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-white hover:bg-white/10" href="#">
+<span class="material-symbols-outlined">group</span>
+<p class="text-sm font-medium">Customers</p>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="border-t border-white/10 pt-4">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="Admin user avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDPHSj8lKSpn7wt1MAfOSZXod-rTGnWVf_6_20crDHuNwKdcLoyxdA5D65cPJETtbjQqDZVH4n7fF06p2J7WXcDy0xPwEJTEXUHhttVvOkEdkc2q-srCq-DJM6OoxyK2YrjcEekGYE1lf5My1pUWN07_vLcXZcFjM3XythZn3ImOz8dNsi_Si4BK7LueXvVXUSA5sTKPXsd87HDHXRzIAeBVS-8wmzZWCYf2NABBvnCZLi-E7QeQWPZefvLCbHhW21_SYzDRCk5-sM");'></div>
+<div class="flex flex-col">
+<h1 class="text-white text-base font-medium">Admin</h1>
+<p class="text-gray-400 text-sm font-normal">admin@finejewelry.com</p>
+</div>
+</div>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-accent-blue text-charcoal text-sm font-bold tracking-wide">
+<span class="truncate">Back to Website</span>
+</button>
+<a class="flex items-center gap-3 px-3 py-2 text-gray-400 hover:text-white" href="#">
+<span class="material-symbols-outlined">logout</span>
+<p class="text-sm font-medium">Sign Out</p>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-8 overflow-y-auto">
+<div class="mx-auto max-w-7xl">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between gap-4 items-center mb-8">
+<h1 class="text-white text-4xl font-black tracking-tighter">Add New Product</h1>
+<div class="flex items-center gap-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-transparent border border-accent-blue text-accent-blue text-sm font-bold tracking-wide hover:bg-accent-blue/10">
+<span class="truncate">Preview</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-700 text-white text-sm font-bold tracking-wide">
+<span class="truncate">Save Draft</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-accent-green text-charcoal text-sm font-bold tracking-wide">
+<span class="truncate">Publish Product</span>
+</button>
+</div>
+</div>
+<!-- Two-column grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Left Column: Images -->
+<div class="lg:col-span-1 flex flex-col gap-6">
+<div class="bg-[#1a1a1a] p-6 rounded-xl">
+<h3 class="text-white text-lg font-bold tracking-tight mb-2">Product Images</h3>
+<p class="text-gray-400 text-sm font-normal mb-4">Drag &amp; drop images or click to upload. The first image is the primary.</p>
+<div class="flex flex-col items-center gap-6 rounded-lg border-2 border-dashed border-gray-600 px-6 py-14 hover:border-accent-green transition-colors">
+<span class="material-symbols-outlined text-gray-400 text-5xl">cloud_upload</span>
+<div class="flex flex-col items-center gap-1">
+<p class="text-white text-base font-bold tracking-tight">Upload Images</p>
+<p class="text-gray-400 text-sm font-normal">Drag and drop your files here</p>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-700 text-white text-sm font-bold tracking-wide">
+<span class="truncate">Browse Files</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Right Column: Product Details -->
+<div class="lg:col-span-2 flex flex-col gap-6">
+<!-- Basic Details -->
+<div class="bg-[#1a1a1a] p-6 rounded-xl">
+<h3 class="text-white text-lg font-bold tracking-tight mb-4">Basic Details</h3>
+<div class="flex flex-col gap-4">
+<div>
+<label class="block text-sm font-medium text-gray-300 mb-2" for="product-name">Product Name</label>
+<input class="w-full rounded-lg border border-gray-600 bg-charcoal p-2.5 text-white placeholder-gray-500 focus:border-accent-green focus:ring-accent-green" id="product-name" placeholder="e.g. Diamond Solitaire Ring" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-300 mb-2" for="sku">SKU</label>
+<input class="w-full rounded-lg border border-gray-600 bg-charcoal p-2.5 text-white placeholder-gray-500 focus:border-accent-green focus:ring-accent-green" id="sku" placeholder="e.g. RNG-SOL-001" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-300 mb-2" for="description">Product Description</label>
+<textarea class="w-full rounded-lg border border-gray-600 bg-charcoal p-2.5 text-white placeholder-gray-500 focus:border-accent-green focus:ring-accent-green" id="description" placeholder="Provide a detailed description of the product..." rows="6"></textarea>
+</div>
+</div>
+</div>
+<!-- Pricing & Inventory -->
+<div class="bg-[#1a1a1a] p-6 rounded-xl">
+<h3 class="text-white text-lg font-bold tracking-tight mb-4">Pricing &amp; Inventory</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-medium text-gray-300 mb-2" for="price">Price</label>
+<div class="relative">
+<span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400">$</span>
+<input class="w-full rounded-lg border border-gray-600 bg-charcoal p-2.5 pl-7 text-white placeholder-gray-500 focus:border-accent-green focus:ring-accent-green" id="price" placeholder="1999.99" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-300 mb-2" for="stock">Stock Quantity</label>
+<input class="w-full rounded-lg border border-gray-600 bg-charcoal p-2.5 text-white placeholder-gray-500 focus:border-accent-green focus:ring-accent-green" id="stock" placeholder="10" type="number"/>
+</div>
+</div>
+</div>
+<!-- Categorization -->
+<div class="bg-[#1a1a1a] p-6 rounded-xl">
+<h3 class="text-white text-lg font-bold tracking-tight mb-4">Categorization</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div>
+<label class="block text-sm font-medium text-gray-300 mb-2" for="category">Category</label>
+<select class="w-full rounded-lg border border-gray-600 bg-charcoal p-2.5 text-white focus:border-accent-green focus:ring-accent-green" id="category">
+<option>Rings</option>
+<option>Necklaces</option>
+<option>Earrings</option>
+<option>Bracelets</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-300 mb-2" for="materials">Materials</label>
+<input class="w-full rounded-lg border border-gray-600 bg-charcoal p-2.5 text-white placeholder-gray-500 focus:border-accent-green focus:ring-accent-green" id="materials" placeholder="18k Gold, Platinum" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-300 mb-2" for="gemstones">Gemstones</label>
+<input class="w-full rounded-lg border border-gray-600 bg-charcoal p-2.5 text-white placeholder-gray-500 focus:border-accent-green focus:ring-accent-green" id="gemstones" placeholder="Diamond, Sapphire" type="text"/>
+</div>
+</div>
+</div>
+<!-- Visibility & Status -->
+<div class="bg-[#1a1a1a] p-6 rounded-xl">
+<h3 class="text-white text-lg font-bold tracking-tight mb-4">Visibility &amp; Status</h3>
+<div class="flex flex-col sm:flex-row gap-6">
+<div class="flex items-center gap-3">
+<label class="relative inline-flex items-center cursor-pointer" for="in-stock-toggle">
+<input checked="" class="sr-only peer" id="in-stock-toggle" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-600 rounded-full peer peer-focus:ring-2 peer-focus:ring-accent-blue peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-accent-green"></div>
+</label>
+<span class="text-sm font-medium text-gray-300">In Stock</span>
+</div>
+<div class="flex items-center gap-3">
+<label class="relative inline-flex items-center cursor-pointer" for="featured-toggle">
+<input class="sr-only peer" id="featured-toggle" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-600 rounded-full peer peer-focus:ring-2 peer-focus:ring-accent-blue peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-accent-green"></div>
+</label>
+<span class="text-sm font-medium text-gray-300">Featured Product</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
