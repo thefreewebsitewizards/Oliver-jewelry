@@ -1,4 +1,6 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import AdminSidebar from '../components/AdminSidebar';
 
 const AdminProducts: React.FC = () => {
   const iconStyle: React.CSSProperties = {
@@ -10,48 +12,7 @@ const AdminProducts: React.FC = () => {
       <div className="font-display bg-background-light dark:bg-background-dark text-white">
         <div className="relative flex h-auto min-h-screen w-full flex-col">
           <div className="flex h-full min-h-screen">
-            <aside className="flex w-64 flex-col border-r border-white/10 bg-[#111814] p-4">
-              <div className="flex flex-col gap-4">
-                <div className="flex items-center gap-3">
-                  <div
-                    className="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
-                    data-alt="Admin user avatar"
-                    style={{
-                      backgroundImage:
-                        'url("https://lh3.googleusercontent.com/aida-public/AB6AXuAbLX00pcPAtgxm3iZHdY0k6M_TjbJkeQARpp0J6QlZdejcGyEOaILbAF-9DCKEgpxgVLfsfCl1R5GHRVh1lAg2yqwR9re4q9fgthruS4SN0WTScPHN9dTT-d8cDJ_Ueal_zKiGs4BO-l6OEc37R8PYMdrpAI7U502g5pY4jJru0W1KRM_lxyz2X069P1y6_C0Ea_evP527bPD-I-x8npH96W1QUBw-bEhpYc9U2YAhn1zrx6gv9Qs6SikvGeq7MxMih8zR9ThKD9c")',
-                    }}
-                  ></div>
-                  <div className="flex flex-col">
-                    <h1 className="text-base font-medium leading-normal text-slate-200">admin@jewelry.com</h1>
-                    <p className="text-sm font-normal leading-normal text-slate-400">Admin</p>
-                  </div>
-                </div>
-                <nav className="flex flex-col gap-2 mt-4">
-                  <a className="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/5 transition-colors" href="#">
-                    <span className="material-symbols-outlined text-slate-300" style={iconStyle}>dashboard</span>
-                    <p className="text-sm font-medium leading-normal text-slate-300">Dashboard</p>
-                  </a>
-                  <a className="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/5 transition-colors" href="#">
-                    <span className="material-symbols-outlined text-slate-300" style={iconStyle}>receipt_long</span>
-                    <p className="text-sm font-medium leading-normal text-slate-300">Orders</p>
-                  </a>
-                  <a className="flex items-center gap-3 px-3 py-2 rounded-lg bg-[#28392f]" href="#">
-                    <span className="material-symbols-outlined text-white" style={iconStyle}>diamond</span>
-                    <p className="text-sm font-medium leading-normal text-white">Products</p>
-                  </a>
-                  <a className="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/5 transition-colors" href="#">
-                    <span className="material-symbols-outlined text-slate-300" style={iconStyle}>group</span>
-                    <p className="text-sm font-medium leading-normal text-slate-300">Customers</p>
-                  </a>
-                </nav>
-              </div>
-              <div className="mt-auto flex flex-col gap-1">
-                <a className="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-white/5 transition-colors" href="#">
-                  <span className="material-symbols-outlined text-slate-300" style={iconStyle}>logout</span>
-                  <p className="text-sm font-medium leading-normal text-slate-300">Sign Out</p>
-                </a>
-              </div>
-            </aside>
+            <AdminSidebar />
             <main className="flex-1 flex-col p-8">
               <div className="flex flex-wrap items-center justify-between gap-4">
                 <div className="flex flex-col gap-2">
@@ -59,10 +20,10 @@ const AdminProducts: React.FC = () => {
                   <p className="text-base font-normal leading-normal text-slate-400">Manage, edit, and view all jewelry products.</p>
                 </div>
                 <div className="flex items-center gap-4">
-                  <a className="flex cursor-pointer items-center justify-center rounded-lg h-10 px-4 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-white/10 transition-colors text-slate-300" href="#">
+                  <Link className="flex cursor-pointer items-center justify-center rounded-lg h-10 px-4 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-white/10 transition-colors text-slate-300" to="/">
                     <span className="material-symbols-outlined mr-2 text-base" style={iconStyle}>arrow_back</span>
                     <span className="truncate">Back to Website</span>
-                  </a>
+                  </Link>
                   <button className="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#28392f] text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-green-800 transition-colors">
                     <span className="material-symbols-outlined mr-2 text-base" style={iconStyle}>add</span>
                     <span className="truncate">Add New Product</span>

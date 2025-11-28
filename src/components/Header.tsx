@@ -46,6 +46,7 @@ const Header: React.FC = () => {
         <Link className="text-white/80 hover:text-white text-sm font-medium leading-normal transition-colors" to="/newly-added">Newly Added</Link>
         <Link className="text-white/80 hover:text-white text-sm font-medium leading-normal transition-colors" to="/about">About Us</Link>
         <Link className="text-white/80 hover:text-white text-sm font-medium leading-normal transition-colors" to="/contact">Contact</Link>
+        <Link className="text-white/80 hover:text-white text-sm font-medium leading-normal transition-colors" to="/admin">Admin</Link>
       </nav>
 
       {/* Right Icons */}
@@ -78,6 +79,7 @@ const Header: React.FC = () => {
           <Link className="text-white text-lg font-medium hover:text-white/80 transition-colors" to="/newly-added" onClick={() => setIsMenuOpen(false)}>Newly Added</Link>
           <Link className="text-white text-lg font-medium hover:text-white/80 transition-colors" to="/about" onClick={() => setIsMenuOpen(false)}>About Us</Link>
           <Link className="text-white text-lg font-medium hover:text-white/80 transition-colors" to="/contact" onClick={() => setIsMenuOpen(false)}>Contact</Link>
+          <Link className="text-white text-lg font-medium hover:text-white/80 transition-colors" to="/admin" onClick={() => setIsMenuOpen(false)}>Admin</Link>
         </nav>
       </div>
     </header>

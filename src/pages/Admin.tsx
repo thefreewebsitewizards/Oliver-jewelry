@@ -1,4 +1,6 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import AdminSidebar from '../components/AdminSidebar';
 
 const Admin: React.FC = () => {
   const iconStyle: React.CSSProperties = {
@@ -6,80 +8,33 @@ const Admin: React.FC = () => {
   };
 
   return (
-    <div className="font-display bg-[#121212] text-[#eaeaea]">
-      <div className="flex min-h-screen">
-        <aside className="w-64 flex-shrink-0 bg-[#1a1a1a] p-4">
-          <div className="flex h-full flex-col justify-between">
-            <div className="flex flex-col gap-8">
-              <div className="flex items-center gap-3 px-2">
-                <span className="material-symbols-outlined text-[#a7d7c5] text-3xl" style={iconStyle}>diamond</span>
-                <span className="text-xl font-bold text-white">FineJewelry</span>
-              </div>
-              <div className="flex flex-col gap-2">
-                <a className="flex items-center gap-3 rounded-lg px-3 py-2 text-white hover:bg-white/10" href="#">
-                  <span className="material-symbols-outlined" style={iconStyle}>dashboard</span>
-                  <p className="text-sm font-medium">Dashboard</p>
-                </a>
-                <a className="flex items-center gap-3 rounded-lg bg-[#a7d7c5]/20 px-3 py-2 text-[#a7d7c5]" href="#">
-                  <span className="material-symbols-outlined" style={iconStyle}>add_box</span>
-                  <p className="text-sm font-medium">Products</p>
-                </a>
-                <a className="flex items-center gap-3 rounded-lg px-3 py-2 text-white hover:bg-white/10" href="#">
-                  <span className="material-symbols-outlined" style={iconStyle}>receipt_long</span>
-                  <p className="text-sm font-medium">Orders</p>
-                </a>
-                <a className="flex items-center gap-3 rounded-lg px-3 py-2 text-white hover:bg-white/10" href="#">
-                  <span className="material-symbols-outlined" style={iconStyle}>group</span>
-                  <p className="text-sm font-medium">Customers</p>
-                </a>
-              </div>
-            </div>
-            <div className="flex flex-col gap-4">
-              <div className="border-t border-white/10 pt-4">
-                <div className="flex items-center gap-3">
-                  <div
-                    className="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
-                    data-alt="Admin user avatar"
-                    style={{
-                      backgroundImage:
-                        'url("https://lh3.googleusercontent.com/aida-public/AB6AXuDPHSj8lKSpn7wt1MAfOSZXod-rTGnWVf_6_20crDHuNwKdcLoyxdA5D65cPJETtbjQqDZVH4n7fF06p2J7WXcDy0xPwEJTEXUHhttVvOkEdkc2q-srCq-DJM6OoxyK2YrjcEekGYE1lf5My1pUWN07_vLcXZcFjM3XythZn3ImOz8dNsi_Si4BK7LueXvVXUSA5sTKPXsd87HDHXRzIAeBVS-8wmzZWCYf2NABBvnCZLi-E7QeQWPZefvLCbHhW21_SYzDRCk5-sM")',
-                    }}
-                  ></div>
-                  <div className="flex flex-col">
-                    <h1 className="text-white text-base font-medium">Admin</h1>
-                    <p className="text-gray-400 text-sm font-normal">admin@finejewelry.com</p>
+    <div className="dark">
+      <div className="font-display bg-background-light dark:bg-background-dark text-white">
+        <div className="relative flex h-auto min-h-screen w-full flex-col">
+          <div className="flex h-full min-h-screen">
+            <AdminSidebar />
+            <main className="flex-1 flex-col p-8 overflow-y-auto">
+              <div className="mx-auto max-w-7xl">
+                <div className="flex flex-wrap justify-between gap-4 items-center mb-8">
+                  <h1 className="text-white text-4xl font-black tracking-tighter">Add New Product</h1>
+                  <div className="flex items-center gap-4">
+                    <Link className="flex cursor-pointer items-center justify-center rounded-lg h-10 px-4 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-white/10 transition-colors text-slate-300" to="/">
+                      <span className="material-symbols-outlined mr-2 text-base" style={iconStyle}>arrow_back</span>
+                      <span className="truncate">Back to Website</span>
+                    </Link>
+                    <button className="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-transparent border border-[#5c9ead] text-[#5c9ead] text-sm font-bold tracking-wide hover:bg-[#5c9ead]/10">
+                      <span className="truncate">Preview</span>
+                    </button>
+                    <button className="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-700 text-white text-sm font-bold tracking-wide">
+                      <span className="truncate">Save Draft</span>
+                    </button>
+                    <button className="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#a7d7c5] text-[#121212] text-sm font-bold tracking-wide">
+                      <span className="truncate">Publish Product</span>
+                    </button>
                   </div>
                 </div>
-              </div>
-              <button className="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#5c9ead] text-[#121212] text-sm font-bold tracking-wide">
-                <span className="truncate">Back to Website</span>
-              </button>
-              <a className="flex items-center gap-3 px-3 py-2 text-gray-400 hover:text-white" href="#">
-                <span className="material-symbols-outlined" style={iconStyle}>logout</span>
-                <p className="text-sm font-medium">Sign Out</p>
-              </a>
-            </div>
-          </div>
-        </aside>
 
-        <main className="flex-1 p-8 overflow-y-auto">
-          <div className="mx-auto max-w-7xl">
-            <div className="flex flex-wrap justify-between gap-4 items-center mb-8">
-              <h1 className="text-white text-4xl font-black tracking-tighter">Add New Product</h1>
-              <div className="flex items-center gap-4">
-                <button className="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-transparent border border-[#5c9ead] text-[#5c9ead] text-sm font-bold tracking-wide hover:bg-[#5c9ead]/10">
-                  <span className="truncate">Preview</span>
-                </button>
-                <button className="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-700 text-white text-sm font-bold tracking-wide">
-                  <span className="truncate">Save Draft</span>
-                </button>
-                <button className="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-[#a7d7c5] text-[#121212] text-sm font-bold tracking-wide">
-                  <span className="truncate">Publish Product</span>
-                </button>
-              </div>
-            </div>
-
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
               <div className="lg:col-span-1 flex flex-col gap-6">
                 <div className="bg-[#1a1a1a] p-6 rounded-xl">
                   <h3 className="text-white text-lg font-bold tracking-tight mb-2">Product Images</h3>
@@ -179,6 +134,8 @@ const Admin: React.FC = () => {
             </div>
           </div>
         </main>
+          </div>
+        </div>
       </div>
     </div>
   );
